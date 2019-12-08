@@ -7,6 +7,6 @@ const as = CardDeck.getCard('AS');
 const aceOfSpades = CardDeck.getCard('Ace of Spades');
 ````
 
-Name | ID | String | Name | ID | String 
---- | --- | --- | --- | --- | ---
-Ace of Spades | as  | <span style="font-size:42px">🂡</span> | Ace of Spades | as  | <span style="font-size:42px">🂡</span> |
+Name | ID | Name | ID | Name | ID | Name | ID
+--- | --- |--- | --- | --- | --- |--- | --- 
+Ace of Spades | as | Ace of Spades | as | Ace of Spades | as | Ace of Spades | as
