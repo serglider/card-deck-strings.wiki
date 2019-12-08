@@ -41,7 +41,7 @@ Name | ID | Name | ID | Name | ID
 Red Joker | rj | White Joker | wj | Black Joker | bj 
 
 ### Trumps
-Trump strings are obtained by id. See the trump list [here](https://en.wikipedia.org/wiki/Playing_cards_in_Unicode).  The Fool index is 0.
+Trump strings are obtained by index in this [list](https://en.wikipedia.org/wiki/Playing_cards_in_Unicode).  The Fool index is 0.
 ```js
 const fool = CardDeck.getTrump(0);
 ````
