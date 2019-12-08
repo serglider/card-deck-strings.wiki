@@ -38,7 +38,7 @@ const redJoker = CardDeck.getJoker('Red Joker');
 ````
 Name | ID | Name | ID | Name | ID 
 --- | --- |--- | --- | --- | --- 
-Red Joker | rj | White Joker | wj | Black Joker | nj 
+Red Joker | rj | White Joker | wj | Black Joker | bj 
 
 ### Trumps
 Trump strings are obtained by id. See the trump list [here](https://en.wikipedia.org/wiki/Playing_cards_in_Unicode).  The Fool index is 0.
